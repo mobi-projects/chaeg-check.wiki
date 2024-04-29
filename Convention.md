@@ -1,4 +1,4 @@
-## 🟩 GitHub Convention
+# 🟩 GitHub Convention
 
 - init : “프로젝트 시작, 초기 설정”
 - feat : “새로운 기능”
@@ -27,7 +27,7 @@
 
 
 
-## 🔷 TS 컨벤션
+# 🔷 TS 컨벤션
 
 - React.FC 명시합니다.
 
