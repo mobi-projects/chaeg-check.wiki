@@ -51,10 +51,10 @@ _이외 추가사항있을 수 있습니다._<br>
 - 3.`<<` , `<`, `>`,`>>` 4종류의 화살표 아이콘이존재합니다.
 <img width="503" alt="image" src="https://github.com/mobi-projects/mobi-3rd-1-typescript/assets/144839872/51dce70b-e55a-493e-97fa-85c6d2f62915"><br>
 ## ✔UserInfo
-사용목적 : userProfile & userNickName으로 이루어진 컴포넌트<br>
+사용목적 : userProfile 이미지를 보여주기위한 컴포넌트 <br>
 요구사항 : userProfile이 없다면 default이미지가 보여져야합니다.(icon으로 설정할예정)<br>
-<img width="176" alt="image" src="https://github.com/mobi-projects/mobi-3rd-1-typescript/assets/144839872/b7fcb063-ec1b-470f-ae01-7662ef09bfdd"><br>
-_userProfile만 따로 분리해서하나의 컴포넌트가 될 수 도있습니다. (아직미정)_
+<img width="96" alt="image" src="https://github.com/mobi-projects/mobi-3rd-1-typescript/assets/144839872/eaa464a1-435c-4883-a8ab-4cc71ef765ce"><br>
+
 ## ✔Dropdown
 사용목적 : 사용자에게 정렬옵션을 제공하기위해 사용합니다.<br/>
 요구사항 : Dropdown에 보여질 text or Icon은 주소창의 Url에 의해서 바뀝니다. (url을 상태로사용)
