@@ -1,5 +1,6 @@
 
-## 화면 비율 (Break Point)
+## 화면 비율
+### Break Point
 - 가로 너비 (폭) 을 기준으로
   - 0 px ~ 400 px 
     - iPhone SE(375 px) 기준 으로 우선 작업
