@@ -23,19 +23,19 @@
 ## 작명
 - 함수명, 변수명은 `camelCase` 로 작성
 - 상수명은 모두 대문자로 작성 (단, 공백은 ‘_’ 로 구분)
-- 이벤트 핸들러 함수는 “on-” 으로 시작하는 `camelCase` 로 작성
-- Component의 폴더명은 소문자로 시작하는 `kebob-case` 로 작성
-- Component의 파일명은 대문자로 시작하는 `kebob-case` 로 작성
+- 이벤트 핸들러 함수는 “on-” 으로 시작하는 `camelCase` 로 작성한다.
+- Component의 폴더명은 소문자로 시작하는 `kebob-case` 로 작성한다.
+- Component의 파일명은 대문자로 시작하는 `kebob-case` 로 작성한다.
 
 ## 함수
-- 함수 스타일은 arrow-function 으로 통일
-- 파라미터에 반드시, 소괄호 사용
+- 함수 스타일은 arrow-function 으로 통일한다.
+- 파라미터에 반드시, 소괄호 사용한다.
 
 ## import/export
-- 모든 모듈 export/import 시, `named export` 를 사용
+- 모든 모듈 export/import 시, `named export` 를 사용한다.
 
 ## barrel file
-- barrel file 은 `src` 폴더 아래, (직계 자식) 폴더에서만 작성.!
+- barrel file 은 `src` 폴더 아래, (직계 자식) 폴더에서만 작성한다.
 
 <br/>
 
@@ -43,16 +43,46 @@
 
 # 🔷 TS 컨벤션
 
-- React.FC 명시합니다.
+- React.FC 명시한다.
 
 ```tsx
 import { FC } from 'react';
 
 const Component: FC = () => {
-	return ();
+  return ();
 }
 export default Component;
 ```
+## 일반
 
-- type 선언 시, 어쩔 수 없는 경우를 제외하고 type alias 로 선언
-- Component 외, 모든 함수는 가까운 type 파일에 호출 시그니쳐 작성
+- type 선언 시, 어쩔 수 없는 경우를 제외하고 type alias 로 선언한다.
+
+## 컴포넌트 프롭스
+
+- 컴포넌트 프롭스 타입을 선언시, 해당 타입의 이름에는 "-PT" 접미사 사용한다.
+
+- 컴포넌트 프롭스 중, "children" 이 필요할 경우 다음과 같이 타입을 선언한다.
+
+```ts
+type SomeComponentPT = PropsWithChildren & {
+  // ...나머지 속성 정의 
+}
+```
+
+## 호출 시그니처
+
+- Component 외, 모든 함수는 가까운 type 파일에 호출 시그니쳐 작성한다.
+
+- 함수에 타입을 부여할 경우, 파라미터 이름은 input 으로 통일하여 다음과 같이 작성한다.
+```ts
+// 타입 선언 시,
+type SomeFunctionFT = ( input : {props1 : number, props2 : string} ) => void
+
+// 함수 선언 시,
+const SomeFunction: SomeFunctionFT = ( { props1, props2 } ) => {}
+```
+
+- 입력/반환 값이 없는 함수의 호출시그니처 선언은 다음과 같이 작성한다.
+```ts
+type SomeFunctionFT = VoidFunction
+```
