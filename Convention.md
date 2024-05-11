@@ -11,7 +11,12 @@
 - depend : “의존성 추가”
 - chore : “단순 작업”
 
--------
+<br/>
+<br/>
+<br/>
+
+----
+
 
 # ⚪️ 코드 컨벤션
 
@@ -31,12 +36,30 @@
 - 함수 스타일은 arrow-function 으로 통일한다.
 - 파라미터에 반드시, 소괄호 사용한다.
 
+- axios 호출 함수 작명은 다음과 같은 형식을 따른다.
+```
+{메서드명}{대상}From{서버-alias}
+
+ex)
+ - getUserFromPeanut()
+ - getBookDetailFromAladin()
+
+- 메서드명 : get, post, patch, put, delete
+- 서버-alias 
+  - 메인 서버는 Peanut
+  - 그 외 서드파티의 경우, 특정할 수 있는 이름
+```
+
+
+
 ## import/export
 - 모든 모듈 export/import 시, `named export` 를 사용한다.
 
 ## barrel file
 - barrel file 은 `src` 폴더 아래, (직계 자식) 폴더에서만 작성한다.
 
+<br/>
+<br/>
 <br/>
 
 ----
@@ -86,3 +109,10 @@ const SomeFunction: SomeFunctionFT = ( { props1, props2 } ) => {}
 ```ts
 type SomeFunctionFT = VoidFunction
 ```
+
+<br/>
+<br/>
+<br/>
+
+----
+
